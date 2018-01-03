@@ -21,27 +21,27 @@ OR
  
 - Build the app from sources. [see building instructions](doc/building.md).
 
-#### Install database
+### Install database
 
 
-##### Create database
+#### Create database
 
     php bin/console doctrine:database:create
        
 
-##### Create schema
+#### Create schema
     
     php bin/console doctrine:schema:create
     
-##### Create sessions table 
+#### Create sessions table 
 
     php bin/console doctrine:migrations:migrate
 
-##### Load fixtures 
+#### Load fixtures 
  
     composer fixtures-dev    
 
-## Configuration
+## Customisations
 
 
 ### Logo

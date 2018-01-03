@@ -19,7 +19,7 @@ Fully built version bundled with all dependencies installed are available under 
 
 OR
  
-- Build the app from sources. [see building instructions](doc/building.md).
+- Build the app from sources. [see building instructions](https://github.com/benIT/e-media/wiki/Building-the-app-from-sources).
 
 ### Install database
 

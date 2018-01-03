@@ -1,0 +1,49 @@
+# Installation 
+
+## Prerequisites  
+
+* Configure web server
+* Configure Database
+
+
+## Installation instructions
+
+### Environment variables 
+
+
+### Install sources
+
+- Checkout a built version on the [releases page](https://github.com/benIT/e-media/releases). 
+
+Fully built version bundled with all dependencies installed are available under `.tgz` archive.
+
+OR
+ 
+- Build the app from sources. [see building instructions](doc/building.md).
+
+#### Install database
+
+
+##### Create database
+
+    php bin/console doctrine:database:create
+       
+
+##### Create schema
+    
+    php bin/console doctrine:schema:create
+    
+##### Create sessions table 
+
+    php bin/console doctrine:migrations:migrate
+
+##### Load fixtures 
+ 
+    composer fixtures-dev    
+
+## Configuration
+
+
+### Logo
+
+To use your custom logo instead of the default one, put it as follow: `web/assets/dist/image/custom-logo.png`

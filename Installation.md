@@ -2,8 +2,8 @@
 
 ## Prerequisites  
 
-* Configure web server
-* Configure Database
+* [Configure webserver](https://github.com/benIT/e-media/wiki/Webserver)
+* [Configure Database](https://github.com/benIT/e-media/wiki/Database)
 
 
 ## Installation instructions

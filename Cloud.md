@@ -1,5 +1,8 @@
 # Cloud
 
+## Environment variables 
+[Checkout the dedicated page for setting up env vars](https://github.com/benIT/e-media/wiki/Environment-variables)
+
 ## Heroku
 
     heroku login

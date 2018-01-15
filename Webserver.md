@@ -2,31 +2,43 @@
 
 ## Nginx
 
-    sudo apt-get install -y nginx
-    VHOST=$(cat <<EOF
     server {
-        listen 80 default_server;
-        listen [::]:80 default_server ipv6only=on;
-    
         root /vagrant/sites/e-media/web;
-        index app.php index.php index.htm;
     
         location / {
-            #dev env
-        #try_files $uri /app_dev.php$is_args$args;
-        #prod env
-        try_files $uri /app.php$is_args$args;
+            try_files $uri /app.php$is_args$args;
+        }
+        location ~ ^/(app_dev|config)\.php(/|$) {
+            fastcgi_pass unix:/run/php/php7.0-fpm.sock;
+            fastcgi_split_path_info ^(.+\.php)(/.*)$;
+            include fastcgi_params;
+            fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+            fastcgi_param DOCUMENT_ROOT $realpath_root;
+        }
+        location ~ ^/app\.php(/|$) {
+            fastcgi_pass unix:/run/php/php7.0-fpm.sock;
+            fastcgi_split_path_info ^(.+\.php)(/.*)$;
+            include fastcgi_params;
+            fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+            fastcgi_param DOCUMENT_ROOT $realpath_root;
+            internal;
+        }
     
+        #used: to stream file directly by the server using 'X-Accel': 
+        #see: https://github.com/benIT/e-media/wiki/Webserver
+        location /stream-files {
+            alias /vagrant/shared/e-media/web/e-media-data/;
+            internal;
         }
     
         location ~ \.php$ {
-        include snippets/fastcgi-php.conf;
-            fastcgi_pass unix:/run/php/php7.0-fpm.sock;   
+            return 404;
         }
+    
+        error_log /var/log/nginx/emedia_error.log;
+        access_log /var/log/nginx/emedia_access.log;
     }
-    EOF
-    )
-    echo "${VHOST}" > /etc/nginx/sites-available/emedia
+
     sudo rm -f /etc/nginx/sites-enabled/default 
     sudo ln -s /etc/nginx/sites-available/emedia /etc/nginx/sites-enabled/emedia
 
@@ -56,7 +68,7 @@ Here a basic vhost for running the app in `/etc/apache2/sites-available/video-ap
             DocumentRoot /vagrant/shared/videoapp/web
     
             <Directory /vagrant/shared/videoapp>
-                    XSendFilePath   /vagrant/shared/videoapp-data/video/
+                    XSendFilePath   /vagrant/shared/e-media/web/e-media-data/
                     Options Indexes FollowSymLinks
                     AllowOverride All
                     Require all granted

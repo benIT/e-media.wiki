@@ -21,7 +21,7 @@ set the following parameter to true, if you want to use webserver to stream file
 
 ## Production
 
-[You should set up real environmentvariables](http://symfony.com/doc/master/configuration/external_parameters.html#configuring-environment-variables-in-production).
+You should set up [real environment variables](http://symfony.com/doc/master/configuration/external_parameters.html#configuring-environment-variables-in-production).
 
 
 

@@ -12,7 +12,7 @@ Setup config variable in [.env](https://github.com/benIT/e-media/blob/master/.en
 `DB_HOST=localhost`
 
 ## Production
-You should set up real environment variables.
+[You should set up real environment]variables(http://symfony.com/doc/master/configuration/external_parameters.html#configuring-environment-variables-in-production).
 
 
 

@@ -92,6 +92,8 @@ Here a basic vhost for running the app in `/etc/apache2/sites-available/emedia.c
     
     # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
     
+Enable site:
+
        sudo a2ensite emedia
 
 

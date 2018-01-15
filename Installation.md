@@ -36,7 +36,7 @@ OR
     
 #### Create sessions table 
 
-    php bin/console doctrine:migrations:migrate
+    php bin/console doctrine:migrations:migrate -n
 
 #### Load fixtures 
  

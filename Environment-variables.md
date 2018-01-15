@@ -15,7 +15,8 @@ Setup config variable in [.env](https://github.com/benIT/e-media/blob/master/.en
 
 `DB_HOST=localhost`
 
-set the following parameter to true, if you want to use webserver to stream file instead of php. But you must configure your webserver to use it.
+set the following parameter to true, if you want to use webserver to stream file instead of php. But you must [configure your webserver](https://github.com/benIT/e-media/wiki/Webserver) to use it.
+
 `USE_X_SENDFILE_MODE=true`
 
 ## Production

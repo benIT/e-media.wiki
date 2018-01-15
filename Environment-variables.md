@@ -19,7 +19,9 @@ set the following variable to true, if you want to use webserver to stream file 
 
 `USE_X_SENDFILE_MODE=true`
 
-set the following variable to the nginx location for serving large files. [see configure your webserver](https://github.com/benIT/e-media/wiki/Webserver)`NGINX_LOCATION_X_SEND_FILE=stream-files`
+set the following variable to the nginx location for serving large files. [see configure your webserver](https://github.com/benIT/e-media/wiki/Webserver)
+
+`NGINX_LOCATION_X_SEND_FILE=stream-files`
 
 ## Production
 

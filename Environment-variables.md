@@ -6,9 +6,13 @@ This project uses [symfony's Dotenv Component.](https://symfony.com/doc/current/
 Setup config variable in [.env](https://github.com/benIT/e-media/blob/master/.env) file:
 
 `DB_NAME=emedia`
+
 `DB_USER=emedia`
+
 `DB_PWD=emedia`
+
 `DB_PORT=`
+
 `DB_HOST=localhost`
 
 ## Production

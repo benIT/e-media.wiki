@@ -65,15 +65,15 @@ Take a look to the configuration in the vhost below.
 
 ### Virtual host
 
-Here a basic vhost for running the app in `/etc/apache2/sites-available/video-app.conf` file:
+Here a basic vhost for running the app in `/etc/apache2/sites-available/emedia.conf` file:
 
     Listen 10000
     <VirtualHost *:10000>
             #ServerName www.example.com
             ServerAdmin webmaster@localhost
-            DocumentRoot /vagrant/shared/videoapp/web
+            DocumentRoot /vagrant/shared/e-media/web
     
-            <Directory /vagrant/shared/videoapp>
+            <Directory /vagrant/shared/e-media>
                     XSendFilePath   /vagrant/shared/e-media/web/e-media-data/
                     Options Indexes FollowSymLinks
                     AllowOverride All
@@ -92,6 +92,8 @@ Here a basic vhost for running the app in `/etc/apache2/sites-available/video-ap
     
     # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
     
+       sudo a2ensite emedia
+
 
 Restart apache2:
     

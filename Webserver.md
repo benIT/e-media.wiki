@@ -1,5 +1,11 @@
 # Webserver
 
+See [this official ressource](https://symfony.com/doc/current/setup/web_server_configuration.html) for webserver configuration.
+
+Large video files are served throught `mod_xsendfile` for Apache and `X-Accel` for Nginx.
+
+Those directives will be used to delegate to webserver large video file serving. [See this controller, for example.](../src/AppBundle/Controller/StreamController.php).
+
 ## Nginx
 
     server {

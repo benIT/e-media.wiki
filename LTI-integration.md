@@ -24,7 +24,7 @@ This action can be achieved using the following command `php bin/console app:lti
 
 ## Learning Tool Consumer side
 
-Here is an exemple with the `external t'ool activity` in MOODLE LMS:
+Here is an exemple with the `external tool activity` in MOODLE LMS:
 
 todo screenshot
 

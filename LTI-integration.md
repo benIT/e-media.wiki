@@ -5,7 +5,7 @@ See this [ressource](https://www.edu-apps.org/code.html) for any information abo
 
 ![schema](https://www.edu-apps.org/coding/tool_launch.png)
 
-# LTI implementataion
+# LTI implementatation
 
 LTI implementation is based on [IMSGlobal/LTI-Tool-Provider-Library-PHP](https://github.com/IMSGlobal/LTI-Tool-Provider-Library-PHP).
 

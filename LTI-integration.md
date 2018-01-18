@@ -13,3 +13,8 @@ More than word, the best thing is to look at coding elements:
 * service: todo
 * controller: todo
 
+
+# Register a new consumer tool
+
+This action can be achieved using the following command `php bin/console app:lti-register-consumer`, eg: 
+`php bin/console app:lti-register-consumer --consumerKey=moodle-prod.local  --consumerName=moodle --consumerSecret=ThisIsASecret`

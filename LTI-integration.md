@@ -1,6 +1,6 @@
 # About LTI
 This app can be used as a 'tool provider' with a 'tool consumer' such as a LMS (moodle, blackboard...)
-See this [ressource about LTI](https://www.edu-apps.org/code.html).
+See this [ressource](https://www.edu-apps.org/code.html) for any information about LTI.
 
 ![schema](https://www.edu-apps.org/coding/tool_launch.png)
 

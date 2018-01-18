@@ -16,6 +16,14 @@ More than word, the best thing is to look at coding elements:
 
 # Register a new consumer tool
 
+## E-media side 
+
 This action can be achieved using the following command `php bin/console app:lti-register-consumer`, eg: 
 
 `php bin/console app:lti-register-consumer --consumerKey=moodle-prod.local  --consumerName=moodle --consumerSecret=ThisIsASecret`
+
+## Learning Tool Consumer side
+
+Here is an exemple with the 'external tool' activity in MOODLE LMS:
+
+todo screenshot

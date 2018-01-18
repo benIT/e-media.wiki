@@ -1,6 +1,6 @@
 # About LTI
 
-see this [ressource about LTI](https://www.edu-apps.org/code.html)
+See this [ressource about LTI](https://www.edu-apps.org/code.html).
 
 ![schema](https://www.edu-apps.org/coding/tool_launch.png)
 

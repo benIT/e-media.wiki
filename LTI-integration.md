@@ -1,5 +1,5 @@
 # About LTI
-This app can be used as a 'tool provider' with a 'tool consumer' such as a LMS (moodle, blackboard...).
+This app can be used as a `tool provider` with a `tool consumer` such as a LMS (moodle, blackboard...).
 
 See this [ressource](https://www.edu-apps.org/code.html) for any information about LTI.
 
@@ -27,3 +27,6 @@ This action can be achieved using the following command `php bin/console app:lti
 Here is an exemple with the 'external tool' activity in MOODLE LMS:
 
 todo screenshot
+
+## Testing
+todo

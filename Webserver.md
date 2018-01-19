@@ -4,16 +4,33 @@ See [this official ressource](https://symfony.com/doc/current/setup/web_server_c
 
 Large video files are served throught `mod_xsendfile` for Apache and `X-Accel` for Nginx.
 
-Those directives will be used to delegate to webserver large video file serving. [See this controller, for example.](../src/AppBundle/Controller/StreamController.php).
+Those directives will be used to delegate to webserver large video file serving. [See this controller, for example.](../src/AppBundle/Controller/StreamController.php)
+
 
 ## Nginx
 
+Download speed are controlled using these directives:
+
+* `limit_rate_after 1m;`
+
+* `limit_rate 150k;`
+
+Vhost:
+
     server {
-        root /vagrant/sites/e-media/web;
-    
+        listen 80 default_server;
+        listen [::]:80 default_server ipv6only=on;
+        listen 443 ssl; 
+        server_name e-media.local;
+        ssl_certificate /etc/nginx/ssl/nginx.crt;
+        ssl_certificate_key /etc/nginx/ssl/nginx.key;
+
+        root /vagrant/shared/e-media/web;
+
         location / {
             try_files $uri /app.php$is_args$args;
         }
+
         location ~ ^/(app_dev|config)\.php(/|$) {
             fastcgi_pass unix:/run/php/php7.0-fpm.sock;
             fastcgi_split_path_info ^(.+\.php)(/.*)$;
@@ -29,24 +46,27 @@ Those directives will be used to delegate to webserver large video file serving.
             fastcgi_param DOCUMENT_ROOT $realpath_root;
             internal;
         }
-    
+   
         #used: to stream file directly by the server using 'X-Accel': 
         #see: https://github.com/benIT/e-media/wiki/Webserver
         location /stream-files {
-            alias /vagrant/shared/e-media/web/e-media-data/;
+            #limit connection rate
+	    limit_rate_after 1m;
+	    limit_rate 150k;
+	    alias /vagrant/shared/e-media/web/e-media-data/;
             internal;
-        }
+        } 
     
         location ~ \.php$ {
             return 404;
         }
-    
         error_log /var/log/nginx/emedia_error.log;
         access_log /var/log/nginx/emedia_access.log;
     }
 
     sudo rm -f /etc/nginx/sites-enabled/default 
     sudo ln -s /etc/nginx/sites-available/emedia /etc/nginx/sites-enabled/emedia
+
 
 
 ## Apache 2

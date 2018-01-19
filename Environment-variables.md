@@ -3,7 +3,7 @@ This project uses [symfony's Dotenv Component.](https://symfony.com/doc/current/
 > Symfony Dotenv never overwrites existing environment variables.
 
 ## Testing and development
-Setup config variable in [.env](https://github.com/benIT/e-media/blob/master/.env) file:
+Setup config variable in [.env](https://github.com/benIT/e-media/blob/master/.env) file located at the root of the project:
 
 `DB_TYPE=pgsql`
 

@@ -21,7 +21,7 @@ Fully built version bundled with all dependencies installed are available under 
 
 OR
  
-- Build the app from sources. [see building instructions](https://github.com/benIT/e-media/wiki/Building-the-app-from-sources).
+- Build the app from sources. [see building instructions](https://github.com/benIT/e-media/wiki/Building-the-app-from-sources). _This option is for developers only since you must rebuild the solution with all depencies and run then build jobs._
 
 ### Set environment variables 
 

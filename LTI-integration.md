@@ -30,4 +30,4 @@ Here is an exemple with the `external tool activity` in MOODLE LMS:
 
 ## Testing
 
-Launch link from LMS, you should see your video. 
+Launch link from LMS, you should see your video and be authenticated. 

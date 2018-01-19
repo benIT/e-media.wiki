@@ -1,7 +1,7 @@
 # Installation 
 
 Technical stack:
-* language: PHP >= 7.0
+* language: >= php-7.0
 * dbms: pgsql or mysql
 * webserver: **nginx** (prefered) or apache2
 

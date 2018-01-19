@@ -8,7 +8,7 @@ Technical stack:
 ## Prerequisites  
 
 * [Configure webserver](https://github.com/benIT/e-media/wiki/Webserver)
-* [Configure Database](https://github.com/benIT/e-media/wiki/Database)
+* [Configure database](https://github.com/benIT/e-media/wiki/Database)
 
 
 ## Installation instructions

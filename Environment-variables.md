@@ -5,6 +5,8 @@ This project uses [symfony's Dotenv Component.](https://symfony.com/doc/current/
 ## Testing and development
 Setup config variable in [.env](https://github.com/benIT/e-media/blob/master/.env) file:
 
+`DB_TYPE=pgsql`
+
 `DB_NAME=emedia`
 
 `DB_USER=emedia`

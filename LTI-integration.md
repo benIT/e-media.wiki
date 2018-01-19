@@ -10,8 +10,8 @@ See this [ressource](https://www.edu-apps.org/code.html) for any information abo
 LTI implementation is based on [IMSGlobal/LTI-Tool-Provider-Library-PHP](https://github.com/IMSGlobal/LTI-Tool-Provider-Library-PHP).
 
 More than word, the best thing is to look at coding elements:
-* service: todo
-* controller: todo
+* [service](https://github.com/benIT/e-media/blob/master/src/AppBundle/Services/LtiToolProvider.php)
+* [controller](https://github.com/benIT/e-media/blob/master/src/AppBundle/Controller/LtiController.php)
 
 
 # Register a new consumer tool
@@ -26,7 +26,8 @@ This action can be achieved using the following command `php bin/console app:lti
 
 Here is an exemple with the `external tool activity` in MOODLE LMS:
 
-todo screenshot
+![ss](https://raw.githubusercontent.com/benIT/e-media/master/doc/screenshots/lti/externalToolMoodleConf.png)
 
 ## Testing
-todo
+
+Launch link from LMS, you should see your video. 

@@ -8,10 +8,6 @@
 
 ## Installation instructions
 
-### Environment variables 
-
-[Checkout the dedicated page for setting up env vars](https://github.com/benIT/e-media/wiki/Environment-variables)
-
 ### Install sources
 
 - Checkout a built version on the [releases page](https://github.com/benIT/e-media/releases). 
@@ -21,6 +17,11 @@ Fully built version bundled with all dependencies installed are available under 
 OR
  
 - Build the app from sources. [see building instructions](https://github.com/benIT/e-media/wiki/Building-the-app-from-sources).
+
+### Environment variables 
+
+[Checkout the dedicated page for setting up env vars](https://github.com/benIT/e-media/wiki/Environment-variables)
+
 
 ### Install database
 

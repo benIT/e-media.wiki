@@ -40,11 +40,13 @@ OR
     
     php bin/console doctrine:schema:create
     
-#### Create sessions table 
+#### Run migrations
 
     php bin/console doctrine:migrations:migrate -n
 
 #### Load fixtures 
+
+This will populate app with sample records: 
  
     composer fixtures-dev    
 

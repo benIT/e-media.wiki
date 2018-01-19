@@ -18,7 +18,7 @@ OR
  
 - Build the app from sources. [see building instructions](https://github.com/benIT/e-media/wiki/Building-the-app-from-sources).
 
-### Environment variables 
+### Set environment variables 
 
 [Checkout the dedicated page for setting up env vars](https://github.com/benIT/e-media/wiki/Environment-variables)
 

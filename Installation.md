@@ -50,6 +50,11 @@ This will populate app with sample records:
  
     composer fixtures-dev    
 
+#### Clear caches 
+
+    php bin/console cache:clear --env=dev
+    php bin/console cache:clear --env=prod
+
 ## Customisations
 
 

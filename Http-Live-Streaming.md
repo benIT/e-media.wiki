@@ -18,3 +18,8 @@ This app implements Http Live Streaming (HLS).
 `inotifywait` will be used ti monitor the filesystem and `ffmpeg` will be used to split video in chunk and generate a .m3u8 playlist.
 
 `ffmpeg -i *.mp4 index.m3u8`
+
+
+## External encoder
+
+todo...

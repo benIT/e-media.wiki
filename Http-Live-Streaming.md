@@ -8,6 +8,9 @@ This app implements Http Live Streaming (HLS).
 
 > Since its requests use only standard HTTP transactions, HTTP Live Streaming can traverse any firewall or proxy server that lets through standard HTTP traffic, unlike UDP-based protocols such as RTP. This also allows content to be offered from conventional HTTP servers as origin and delivered over widely available HTTP-based content delivery networks.
 
+# Client
+
+HLS is consumed by videojs with [its HLS dedicated lib](https://github.com/videojs/videojs-contrib-hls).
 # Encoding
 
 ## Basic shell encoder

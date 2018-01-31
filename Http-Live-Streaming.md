@@ -20,8 +20,7 @@ HLS is consumed by videojs with [its HLS dedicated lib](https://github.com/video
 
 `inotifywait` will be used ti monitor the filesystem and `ffmpeg` will be used to split video in chunk and generate a .m3u8 playlist.
 
-`ffmpeg -i *.mp4 index.m3u8`
-
+[Checkout encoding shell scripts](https://github.com/benIT/e-media/tree/master/bin/encoder)
 
 ## External encoder
 

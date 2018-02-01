@@ -15,8 +15,7 @@ HLS is consumed by videojs with [its HLS dedicated lib](https://github.com/video
 
 ## Basic shell encoder
 
-`sudo apt-get -y install inotify-tools`
-`sudo apt-get -y install ffmpeg`
+`sudo apt-get -y install inotify-tools ffmpeg`
 
 `inotifywait` will be used ti monitor the filesystem and `ffmpeg` will be used to split video in chunk and generate a .m3u8 playlist.
 

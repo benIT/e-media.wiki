@@ -8,9 +8,24 @@ Those directives will be used to delegate to webserver large video file serving.
 
 ## PHP
 
-   `sudo apt-get install -y sudo apt-get -y php7.0 php7.0-fpm php-xml php-pgsql`
+   `sudo apt-get install -y php7.0 php7.0-fpm php-xml php-pgsql`
+
+
+### php.ini configuration
+
+    upload_max_filesize = 2048M
+    post_max_size = 2048M
+
+    sudo service php7.0-fpm restart
+
 
 ## Nginx
+
+### nginx conf
+
+in `/etc/nginx/nginx.conf`:
+
+        client_max_body_size 2048M;
 
 Download speed are controlled using these directives:
 

@@ -6,6 +6,9 @@ Large video files are served throught `mod_xsendfile` for Apache and `X-Accel` f
 
 Those directives will be used to delegate to webserver large video file serving. [See this controller, for example.](../src/AppBundle/Controller/StreamController.php)
 
+## PHP
+
+   `sudo apt-get install php-xml php-pgsql`
 
 ## Nginx
 

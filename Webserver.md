@@ -8,7 +8,7 @@ Those directives will be used to delegate to webserver large video file serving.
 
 ## PHP
 
-   `sudo apt-get install php-xml php-pgsql`
+   `sudo apt-get install -y sudo apt-get -y php7.0 php7.0-fpm php-xml php-pgsql`
 
 ## Nginx
 

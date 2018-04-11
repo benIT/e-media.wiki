@@ -48,7 +48,7 @@ OR
 
 This will populate app with sample records: 
  
-    composer fixtures-dev    
+    php bin/console doctrine:fixtures:load --no-interaction --env=dev
 
 #### Clear caches 
 

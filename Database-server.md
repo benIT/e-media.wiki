@@ -17,6 +17,5 @@ See the [dedicated environment variable page.](https://github.com/benIT/e-media/
 
 ### Server requirement
                         
-    sudo apt-get -y install postgresql phppgadmin php7.0-pgsql
-    sudo phpenmod pdo_pgsql
+    sudo apt-get -y install postgresql phppgadmin
     sudo -u postgres psql -c "CREATE USER emedia WITH PASSWORD 'emedia' CREATEDB;"

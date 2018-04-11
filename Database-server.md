@@ -19,3 +19,14 @@ See the [dedicated environment variable page.](https://github.com/benIT/e-media/
                         
     sudo apt-get -y install postgresql phppgadmin
     sudo -u postgres psql -c "CREATE USER emedia WITH PASSWORD 'emedia' CREATEDB;"
+
+### Configuration
+
+Edit  `/etc/postgresql/10/main/pg_hba.conf`: 
+
+    #allow only webserver access,eg: 1.2.3.4
+    host  all  all 1.2.3.4/0 md5
+
+Edit `/etc/postgresql/10/main/postgresql.conf`:
+
+    listen_addresses ='*' 
